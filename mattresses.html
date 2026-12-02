@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تفصيل فرشة حسب المقاس | DLUX Home | ديلوكس هوم</title>
+<meta name="description" content="DLUX Home | ديلوكس هوم - تفصيل فرشات النوم حسب المقاس والمواصفات. أدخل مقاسك وأرسل طلبك عبر واتساب. المصنع: ريف دمشق - التل - الشارع الرئيسي قبل المشفى الوطني مقابل صيدلية شهيناز.">
+<meta name="keywords" content="ديلوكس هوم, DLUX Home, مفروشات ديلوكس هوم, مفروشات التل, مفروشات ريف دمشق, تفصيل فرشات حسب المقاس, فرشات طبية, تجديد أثاث, بخ وتجديد دهان الخشب, بخ ذهبي, بخ فضي, بخ بني, بخ جوز, بخ فينكيه, بخ كرز, بخ أصفر, تشميع خشب">
+
+<link rel="icon" type="image/webp" href="images/logo.webp">
+<link rel="apple-touch-icon" href="images/logo.webp">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@600;700&amp;family=Tajawal:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">تجاوز إلى المحتوى</a>
+<div class="topbar"><div class="wrap">📍 المصنع: ريف دمشق - التل - الشارع الرئيسي قبل المشفى الوطني مقابل صيدلية شهيناز</div></div>
+<header class="header"><div class="wrap header-row">
+<a class="brand" href="index.html"><img class="brand-logo" src="images/logo.webp" alt="شعار DLUX Home" width="48" height="48"><div class="brand-text"><strong>مفروشات ديلوكس هوم</strong><span>مفروشات • ستائر • تنجيد سيارات</span></div></a>
+<nav class="nav" aria-label="التنقل الرئيسي"><a href="index.html">الرئيسية</a><a href="index.html#services">خدماتنا</a><a href="mattresses.html">تفصيل الفرشات</a><a href="index.html#contact">راسلنا</a></nav>
+</div></header>
+<p class="alert needs-config" hidden>تعذر تحميل بيانات التواصل. يرجى المحاولة لاحقاً.</p>
+<main id="main">
+
+<section class="hero hero-small"><div class="wrap narrow stack"><h1>فرشتك على مقاسك</h1><p class="lead">أدخل التفاصيل، راجع الملخص، ثم أرسله عبر واتساب.</p></div></section>
+<section class="section"><div class="wrap narrow stack">
+<figure><img class="photo banner-photo" src="images/living-room.webp" alt="غرفة جلوس بتصميم هادئ" width="1400" height="788" fetchpriority="high" decoding="async"><figcaption class="small muted">صورة توضيحية</figcaption></figure>
+<form id="mattress-form" class="form panel" novalidate>
+<fieldset><legend>المقاس بالسنتيمتر</legend><div class="three"><div class="field"><label for="length">الطول</label><input id="length" inputmode="decimal" placeholder="سم" maxlength="6" aria-describedby="length-error"><span class="error" id="length-error" role="alert"></span></div><div class="field"><label for="width">العرض</label><input id="width" inputmode="decimal" placeholder="سم" maxlength="6" aria-describedby="width-error"><span class="error" id="width-error" role="alert"></span></div><div class="field"><label for="height">السماكة</label><input id="height" inputmode="decimal" placeholder="سم" maxlength="6" aria-describedby="height-error"><span class="error" id="height-error" role="alert"></span></div></div></fieldset>
+<div class="field"><label for="firmness">القساوة المفضلة</label><select id="firmness"><option>لا أعرف</option><option>طرية</option><option>متوسطة</option><option>قاسية</option></select></div>
+<div class="field"><label for="users">عدد المستخدمين</label><select id="users" aria-describedby="users-error"><option value="">اختر</option><option>شخص واحد</option><option>شخصان</option></select><span class="error" id="users-error" role="alert"></span></div>
+<div class="field"><label for="area">المنطقة</label><input id="area" maxlength="60" placeholder="مثال: التل" aria-describedby="area-error"><span class="error" id="area-error" role="alert"></span></div>
+<div class="field"><label for="notes">ملاحظات (اختياري)</label><textarea id="notes" rows="3" maxlength="300" placeholder="شكل خاص، خامة مفضلة..."></textarea></div>
+<p class="small muted">في الحالات الصحية، استشر طبيبك قبل اختيار الفرشة.</p>
+<button class="btn btn-primary" type="submit" disabled>مراجعة الطلب</button>
+</form>
+<div id="summary" class="form panel" hidden>
+<h2 id="summary-title" tabindex="-1">راجع طلبك</h2>
+<textarea id="summary-text" rows="10" readonly aria-label="نص رسالة الطلب"></textarea>
+<p><strong>لم يُرسل الطلب بعد.</strong> افتح واتساب ثم اضغط «إرسال» داخل المحادثة.</p>
+<a class="btn btn-wa" id="send-wa" href="#summary" target="_blank" rel="noopener">فتح واتساب</a>
+<div class="actions"><button type="button" class="btn btn-outline" id="copy">نسخ الرسالة</button><button type="button" class="btn btn-outline" id="edit">تعديل الطلب</button></div>
+<p class="small">إن لم يفتح واتساب، انسخ الرسالة وأرسلها إلى: <span dir="ltr" id="wa-number"></span></p>
+<p id="copy-status" role="status"></p>
+</div></div></section>
+</main>
+<footer class="footer"><strong>مفروشات ديلوكس هوم | DLUX Home</strong><span>مفروشات • ستائر • تنجيد سيارات</span><span>📍 ريف دمشق - التل - الشارع الرئيسي قبل المشفى الوطني مقابل صيدلية شهيناز</span><div class="colors"><span>ألوان البخ المتوفرة:</span><ul><li>ذهبي</li><li>فضي</li><li>بني</li><li>جوز</li><li>فينكيه</li><li>كرز</li><li>أصفر</li><li>تشميع</li></ul></div><span data-delivery></span></footer>
+<div class="fab" id="fab" hidden>
+<nav class="fab-menu" id="fab-menu" aria-label="طرق التواصل" hidden></nav>
+<button type="button" class="fab-toggle" id="fab-toggle" aria-expanded="false" aria-controls="fab-menu">
+<svg class="icon fab-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg>
+<svg class="icon fab-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+<span id="fab-label">تواصل معنا</span></button>
+</div>
+<noscript><p class="alert">فعّل JavaScript لاستخدام نموذج الفرشة وأزرار التواصل، أو راسلنا من <a href="index.html#contact">نموذج الرسائل</a>.</p></noscript>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/mattress.js"></script>
+</body>
+</html>
